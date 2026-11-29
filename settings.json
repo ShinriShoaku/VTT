@@ -67,7 +67,7 @@
       "version": "1.0.0"
     },
     "Koharu normal": {
-      "displayName": "Koharu noarmal",
+      "displayName": "Koharu normal",
       "iconUrl": "https://github.com/ShinriShoaku/VTT/blob/main/model/image/koharu.png",
       "fileUrl": "https://github.com/ShinriShoaku/VTT/blob/main/model/koharu_normal.zip",
       "version": "1.0.0"
@@ -96,11 +96,11 @@
       "fileUrl": "https://github.com/ShinriShoaku/VTT/blob/main/model/mutsuki.zip",
       "version": "1.0.0"
     },
-    "Mutsuki": {
+    "Mutsuki Default": {
       "displayName": "Mutsuki",
       "iconUrl": "https://github.com/ShinriShoaku/VTT/blob/main/model/image/mutsuki.png",
       "fileUrl": "https://github.com/ShinriShoaku/VTT/blob/main/model/mutsuki_home.zip",
-      "version": "2.1.0"
+      "version": "3.1.0"
     },
     "Rita": {
       "displayName": "Rita",
@@ -130,7 +130,7 @@
       "displayName": "Mari Sport",
       "iconUrl": "https://github.com/ShinriShoaku/VTT/blob/main/model/image/mari_sport.png",
       "fileUrl": "https://github.com/ShinriShoaku/VTT/blob/main/model/mari_sport.zip",
-      "version": "3.2.0"
+      "version": "4.2.0"
     }
   }
 }
