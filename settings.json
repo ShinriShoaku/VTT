@@ -135,7 +135,7 @@
     "hoshino" : {
       "displayName": "Hoshino Default",
       "iconUrl": "https://github.com/ShinriShoaku/VTT/blob/main/model/image/hoshino.png",
-      "fileUrl": "https://github.com/ShinriShoaku/VTT/blob/main/model/hoshino_default.zip",
+      "fileUrl": "https://github.com/ShinriShoaku/VTT/raw/refs/heads/main/model/hoshino_default.zip",
       "version": "1.0.0"
     }
   }
