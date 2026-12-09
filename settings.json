@@ -132,7 +132,7 @@
       "fileUrl": "https://github.com/ShinriShoaku/VTT/blob/main/model/mari_sport.zip",
       "version": "4.2.0"
     }, 
-    "hoshino" : {
+    "hoshino_default" : {
       "displayName": "Hoshino Default",
       "iconUrl": "https://github.com/ShinriShoaku/VTT/blob/main/model/image/hoshino.png",
       "fileUrl": "https://github.com/ShinriShoaku/VTT/raw/refs/heads/main/model/hoshino_default.zip",
